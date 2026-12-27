@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notification and tile icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeLineJoin="round" android:pathData="M32 10 L49 16.5 V30.5 C49 41.5 41.5 49.5 32 53.5 C22.5 49.5 15 41.5 15 30.5 V16.5 Z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5.5" android:strokeLineCap="round"
+        android:strokeLineJoin="round" android:pathData="M24 31.5 L29.5 37 L40.5 26" />
+</vector>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="tab_status">Status</string>
+    <string name="tab_log">Geblokkeerd</string>
+    <string name="tab_lists">Lijsten</string>
+    <string name="tab_entries">Items</string>
+    <string name="tab_more">Meer</string>
+
+    <!-- Status -->
+    <string name="status_on">Bescherming aan</string>
+    <string name="status_off">Bescherming uit</string>
+    <string name="status_paused">Gepauzeerd tot %1$s</string>
+    <string name="status_protected">Advertenties en trackers worden geblokkeerd</string>
+    <string name="status_unprotected">Advertenties en trackers worden niet geblokkeerd</string>
+    <string name="status_paused_text">Alle verzoeken worden doorgelaten</string>
+    <plurals name="lists_hosts">
+        <item quantity="one">%1$d lijst · %2$s hosts</item>
+        <item quantity="other">%1$d lijsten · %2$s hosts</item>
+    </plurals>
+    <string name="stats_explain">Een verzoek is het opzoeken van een hostnaam (DNS) door een app of website op de telefoon. Geblokkeerd betekent: HostsPal heeft de verbinding met een advertentie-, tracking- of schadelijke server tegengehouden voordat die begon.</string>
+    <string name="stats_today">Vandaag</string>
+    <string name="stats_total">Totaal</string>
+    <string name="stats_total_since">Totaal sinds %1$s</string>
+    <string name="stats_blocked_share">geblokkeerd · %1$d %%</string>
+    <string name="stats_of_queries">van %1$s verzoeken</string>
+    <string name="stats_what">Wat wordt hier geteld?</string>
+    <string name="status_no_lists">Nog geen blokkeerlijst gedownload. Dat gebeurt automatisch na het inschakelen.</string>
+    <string name="pause_5">5 min pauze</string>
+    <string name="pause_60">1 uur pauze</string>
+    <string name="resume">Hervatten</string>
+    <string name="lists_updated">Lijsten bijgewerkt: %1$s</string>
+    <string name="lists_never">Lijsten nog niet bijgewerkt</string>
+    <string name="lists_wait_wifi">De volgende automatische update wacht op wifi.</string>
+    <string name="update_now">Nu bijwerken</string>
+    <string name="updating">Bijwerken…</string>
+    <string name="private_dns_warning">‘Privé-DNS’ van Android is ingesteld op een provider. Verzoeken gaan dan buiten HostsPal om. Zet het op ‘Uit’ of ‘Automatisch’.</string>
+    <string name="open_settings">Instellingen openen</string>
+    <string name="always_on_hint">Tip: stel HostsPal in de VPN-instellingen van Android in als ‘Always-on VPN’. Android houdt het dan betrouwbaar actief.</string>
+    <string name="vpn_settings">VPN-instellingen</string>
+    <string name="hint_done">Klaar</string>
+    <string name="vpn_denied">Zonder de VPN-toestemming kan HostsPal niet filteren.</string>
+
+    <!-- Log -->
+    <string name="log_empty">Nog niets geblokkeerd. Hosts die HostsPal blokkeert, verschijnen hier; met één tik sta je er een weer toe.</string>
+    <string name="log_allow">Toestaan</string>
+    <string name="log_clear">Wissen</string>
+    <string name="log_switch">Geblokkeerde hosts bijhouden</string>
+    <string name="log_off">Het logboek staat uit. Zet het aan als iets niet werkt: je ziet dan welke hosts HostsPal blokkeert en kunt er een met één tik toestaan. De lijst blijft op de telefoon en wordt gewist als je het logboek uitzet.</string>
+    <string name="log_summary">%1$s verschillende hosts · %2$s verzoeken geblokkeerd sinds het logboek aanstaat</string>
+    <string name="log_sort_count">Meest voorkomend</string>
+    <string name="log_sort_recent">Meest recent</string>
+    <string name="log_last">laatst om %1$s</string>
+    <string name="log_allow_app">App ‘%1$s’ volledig toestaan</string>
+    <string name="log_app_allowed">App ‘%1$s’ is toegestaan</string>
+    <string name="log_app_allowed_msg">‘%1$s’ werkt nu zonder filter</string>
+    <string name="log_allowed">%1$s is nu toegestaan</string>
+
+    <!-- Lists -->
+    <string name="lists_intro">Compacte lijsten houden HostsPal snel. AdAway en Peter Lowe blokkeren samen ongeveer 10.000 advertentie- en trackingservers.</string>
+    <string name="list_add">Lijst toevoegen</string>
+    <string name="list_own">Eigen adres</string>
+    <string name="list_size">Ongeveer %1$s namen</string>
+    <string name="list_active">%1$s is actief</string>
+    <string name="list_add_named">%1$s toevoegen</string>
+    <string name="list_text_adaway">Advertenties in apps en op mobiele sites. Klein, blokkeert zelden te veel.</string>
+    <string name="list_text_peterlowe">Advertentie- en trackingservers. Klein, vult AdAway aan.</string>
+    <string name="list_text_oisd">Advertenties en trackers, zo gekozen dat er bijna niets stukgaat.</string>
+    <string name="list_text_hagezi_light">Advertenties, trackers en telemetrie. De volgende stap als je nog veel advertenties ziet.</string>
+    <string name="list_text_hagezi_normal">Strenger dan Light, dat er al in zit. Af en toe kan een app haperen.</string>
+    <string name="done">Klaar</string>
+    <string name="list_name">Naam</string>
+    <string name="list_url">URL</string>
+    <string name="list_url_https">Alleen adressen met https://</string>
+    <string name="list_status_ok">%1$s items · %2$s</string>
+    <string name="list_status_new">Nog niet gedownload</string>
+    <string name="list_status_error">Fout: %1$s</string>
+    <string name="list_delete">Lijst verwijderen</string>
+    <string name="list_delete_confirm">‘%1$s’ verwijderen?</string>
+
+    <!-- Entries -->
+    <string name="entries_own">Eigen</string>
+    <string name="entries_whitelist">Toegestaan</string>
+    <string name="entries_apps">Apps</string>
+    <string name="apps_intro">Toegestane apps gaan volledig buiten het filter om: er wordt niets geblokkeerd en er is ook geen bescherming tegen schadelijke sites. Bedoeld voor streaming- of bankapps die niet met het filter werken. HostsPal maakt bij een wijziging kort opnieuw verbinding.</string>
+    <string name="apps_search">Apps zoeken</string>
+    <string name="apps_hint_android_auto">Google-service, standaard toegestaan. Android Auto maakt geen verbinding zolang het via een VPN loopt.</string>
+    <string name="apps_hint_play_services">Google-service, standaard toegestaan: Android Auto heeft die nodig. Uitgeschakeld filtert HostsPal ook de trackers van Google zelf.</string>
+    <string name="apps_hint_google">Google-service, standaard toegestaan zodat Android Auto werkt.</string>
+    <string name="apps_allowed_count">%1$d toegestaan</string>
+    <string name="apps_bypass">Toegestaan, zonder filter</string>
+    <string name="entries_empty">Geen eigen items. Blokkeer een site voor een tijdje of geef een apparaat in je thuisnetwerk een naam.</string>
+    <string name="entry_add">Item toevoegen</string>
+    <string name="entry_edit">Item bewerken</string>
+    <string name="entry_host">Hostnaam</string>
+    <string name="entry_address">Adres (leeg = blokkeren)</string>
+    <string name="entry_group">Groep (optioneel)</string>
+    <string name="entry_comment">Opmerking (optioneel)</string>
+    <string name="entry_blocked">geblokkeerd</string>
+    <string name="entry_invalid_host">Ongeldige hostnaam</string>
+    <string name="entry_invalid_address">Ongeldig IP-adres</string>
+    <string name="no_group">Zonder groep</string>
+    <string name="whitelist_intro">Geen enkele lijst blokkeert deze hosts, ook niet hun subdomeinen.</string>
+    <string name="whitelist_empty">Er zijn geen toegestane hosts.</string>
+    <string name="whitelist_add">Host toestaan</string>
+
+    <!-- More -->
+    <string name="settings">Instellingen</string>
+    <string name="upstream_title">DNS-server voor toegestane hosts</string>
+    <string name="upstream_cf_security">Cloudflare 1.1.1.2: blokkeert malware (standaard)</string>
+    <string name="upstream_cf">Cloudflare 1.1.1.1</string>
+    <string name="upstream_quad9">Quad9 9.9.9.9: blokkeert malware</string>
+    <string name="upstream_network">DNS van het netwerk: de router op wifi, onderweg de mobiele provider</string>
+    <string name="upstream_custom">Eigen server</string>
+    <string name="upstream_local_hint">Namen uit het thuisnetwerk (bijv. fritz.box, apparaatnamen) vraagt HostsPal altijd aan de router.</string>
+    <string name="upstream_custom_hint">IP-adressen, gescheiden door komma’s</string>
+    <string name="encrypt_dns">DNS-verzoeken versleutelen (DNS over TLS)</string>
+    <string name="encrypt_dns_on">De beheerder van de wifi of de mobiele provider kan niet meelezen of wijzigen welke hosts worden opgevraagd. Blokkeert een netwerk dit, dan vraagt HostsPal daar onversleuteld.</string>
+    <string name="encrypt_dns_active">Actief: versleuteld naar %1$s. Blokkeert een netwerk dit, dan vraagt HostsPal daar onversleuteld.</string>
+    <string name="encrypt_dns_blocked">Dit netwerk staat geen versleutelde verzoeken toe. HostsPal vraagt hier onversleuteld en probeert het om de paar minuten opnieuw.</string>
+    <string name="encrypt_dns_off">Uit: de beheerder van de wifi of de mobiele provider kan meelezen welke hosts worden opgevraagd.</string>
+    <string name="encrypt_dns_network">Niet beschikbaar met de DNS van het netwerk. Of de router zijn eigen verzoeken versleutelt, stel je in de router in.</string>
+    <string name="encrypt_dns_unknown">Niet beschikbaar voor deze server. Het werkt met Cloudflare, Quad9, Google en AdGuard.</string>
+    <string name="start_on_boot">Bescherming inschakelen na opnieuw opstarten</string>
+    <string name="show_notification">Melding tonen zolang de bescherming aanstaat</string>
+    <string name="show_notification_off">HostsPal werkt stil op de achtergrond. Android toont alleen het sleutelpictogram voor de VPN. Pauzeren en uitschakelen kan in de app of met de tegel in de snelle instellingen.</string>
+    <string name="wifi_only">Lijsten alleen via wifi bijwerken</string>
+    <string name="language">Taal van de app</string>
+    <string name="data">Gegevens</string>
+    <string name="export">Configuratie exporteren</string>
+    <string name="import_">Configuratie importeren</string>
+    <string name="exported">Configuratie geëxporteerd</string>
+    <string name="imported">Configuratie geïmporteerd</string>
+    <string name="import_failed">Importeren mislukt: %1$s</string>
+    <string name="updates">App-updates</string>
+    <string name="update_fdroid">Deze versie komt van F-Droid. De F-Droid-app installeert de updates.</string>
+    <string name="update_check">Naar updates zoeken</string>
+    <string name="update_checking">Zoeken…</string>
+    <string name="update_current">Je hebt de nieuwste versie.</string>
+    <string name="update_available">Versie %1$s is beschikbaar.</string>
+    <string name="update_install">%1$s installeren</string>
+    <string name="update_browser">In plaats daarvan in de browser downloaden</string>
+    <string name="update_downloading">%1$s wordt gedownload…</string>
+    <string name="update_installing">%1$s wordt geïnstalleerd: HostsPal start kort opnieuw.</string>
+    <string name="update_permission">Om updates zelf te installeren heeft HostsPal van Android toestemming nodig om apps te installeren.</string>
+    <string name="update_allow">Updates toestaan</string>
+    <string name="update_failed">Update mislukt: %1$s</string>
+    <string name="update_auto">Updates automatisch installeren</string>
+    <string name="update_info">HostsPal kijkt één keer per dag op hostspal.net of er een nieuwe versie is. Het installeert alleen eigen updates, en alleen als die met dezelfde sleutel zijn ondertekend als deze app.</string>
+    <string name="channel_updates">App-updates</string>
+    <string name="update_available_title">HostsPal %1$s is beschikbaar</string>
+    <string name="update_ready_title">HostsPal-update klaar</string>
+    <string name="update_tap">Tik om te installeren.</string>
+    <string name="setup_title">HostsPal instellen</string>
+    <string name="setup_text">Om je te beschermen heeft HostsPal deze toestemmingen nodig:</string>
+    <string name="setup_vpn">VPN-verbinding: alleen voor DNS, het overige verkeer loopt er niet doorheen</string>
+    <string name="setup_notifications">Meldingen: status van de bescherming, pauze en updates</string>
+    <string name="setup_install">Apps installeren: voor automatische updates van HostsPal (optioneel)</string>
+    <string name="setup_allow">Toestaan</string>
+    <string name="setup_done">Klaar</string>
+    <string name="setup_later">Later</string>
+    <string name="setup_close">Voltooien</string>
+    <string name="about">Over HostsPal</string>
+    <string name="version">Versie %1$s</string>
+    <string name="about_text">DNS-filter voor Android: blokkeerlijsten, eigen items en een schakelaar voor de bescherming. Gratis en open source, zonder tracking.</string>
+    <string name="website">Website</string>
+    <string name="warranty_title">Geen garantie</string>
+    <string name="warranty_text">HostsPal wordt gratis en zonder enige garantie aangeboden, zoals beschreven in de MIT-licentie. Je gebruikt het op eigen risico. Blokkeerlijsten komen van derden; hun auteurs zijn verantwoordelijk voor de inhoud.</string>
+    <string name="licenses">Licenties</string>
+    <string name="limits_title">Grenzen van een DNS-filter</string>
+    <string name="limits_text">Er kan maar één VPN tegelijk actief zijn. Apps met eigen versleutelde DNS (bijv. ‘Beveiligde DNS’ in Chrome) omzeilen het filter. Advertenties die van hetzelfde domein komen als de inhoud, zoals op YouTube, zijn niet op hostnaam te blokkeren.</string>
+
+    <!-- Common -->
+    <string name="add">Toevoegen</string>
+    <string name="save">Opslaan</string>
+    <string name="cancel">Annuleren</string>
+    <string name="delete">Verwijderen</string>
+    <string name="close">Sluiten</string>
+
+    <!-- Notification and tile -->
+    <string name="channel_protection">Bescherming</string>
+    <string name="notif_on_title">Bescherming aan</string>
+    <string name="notif_on_text">Advertenties en trackers worden geblokkeerd</string>
+    <string name="notif_paused_title">Bescherming gepauzeerd</string>
+    <string name="notif_paused_text">Weer aan om %1$s</string>
+    <string name="action_pause5">5 min pauze</string>
+    <string name="action_pause60">1 uur pauze</string>
+    <string name="action_resume">Hervatten</string>
+    <string name="action_off">Uitschakelen</string>
+    <string name="tile_on">Aan</string>
+    <string name="tile_off">Uit</string>
+    <string name="tile_paused">Gepauzeerd</string>
+</resources>

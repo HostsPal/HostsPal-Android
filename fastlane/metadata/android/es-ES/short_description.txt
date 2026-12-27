@@ -1,0 +1,1 @@
+Bloquea anuncios y rastreadores con listas de hosts. Filtro DNS local y ligero

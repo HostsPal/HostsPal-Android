@@ -1,0 +1,20 @@
+<p>O HostsPal bloqueia servidores de anúncios, de rastreamento e maliciosos em todo o telefone: nos apps e em qualquer navegador, sem root. Funciona como um arquivo hosts: os nomes das listas de bloqueio simplesmente não são resolvidos.</p>
+
+<p><b>Como funciona</b><br>
+O HostsPal usa uma VPN local pela qual passam somente as consultas DNS. O restante do tráfego vai direto, por isso o consumo de bateria é baixo. Os nomes permitidos são consultados no servidor DNS que você escolher (padrão Cloudflare 1.1.1.2, criptografado).</p>
+
+<p><b>Recursos</b></p>
+<ul>
+<li>Listas de bloqueio a partir de uma URL; AdAway e a de Peter Lowe por padrão</li>
+<li>Atualização automática das listas</li>
+<li>Entradas próprias, hosts permitidos e apps inteiros sem filtro</li>
+<li>Registro de hosts bloqueados (desativado por padrão) e estatísticas</li>
+<li>Pausa de 5 minutos ou 1 hora e bloco das configurações rápidas</li>
+<li>Exportar e importar a configuração</li>
+</ul>
+
+<p><b>Privacidade</b><br>
+Sem rastreamento, sem análise, sem conta.</p>
+
+<p><b>Bom saber</b><br>
+Só uma VPN pode estar ativa por vez. O DNS particular do Android deve estar desativado ou automático. Navegadores com DNS sobre HTTPS próprio ignoram o filtro.</p>

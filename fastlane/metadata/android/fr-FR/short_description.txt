@@ -1,0 +1,1 @@
+Bloque pubs et traqueurs avec des listes hosts. Filtre DNS local et léger

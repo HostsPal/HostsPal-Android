@@ -1,0 +1,1 @@
+Blocks ads and trackers with hosts lists. Local DNS filter, easy on the battery

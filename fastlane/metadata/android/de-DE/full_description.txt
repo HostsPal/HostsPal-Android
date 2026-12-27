@@ -1,0 +1,27 @@
+<p>HostsPal blockiert Werbe-, Tracking- und Schadserver auf dem ganzen Handy – in Apps und in jedem Browser, ohne Root. Es funktioniert wie eine Hosts-Datei: Namen auf den Sperrlisten lösen sich einfach nicht auf.</p>
+
+<p><b>So funktioniert es</b><br>
+HostsPal betreibt ein lokales VPN, durch das nur die DNS-Anfragen laufen. Der übrige Verkehr geht unberührt daran vorbei, deshalb braucht es kaum Akku. Gesperrte Namen bekommen 0.0.0.0, alles andere geht an einen DNS-Server deiner Wahl (Standard Cloudflare 1.1.1.2, der auch Schadseiten sperrt, oder der DNS deines Netzes). Namen aus dem Heimnetz wie fritz.box oder .local gehen immer an deinen Router.</p>
+
+<p><b>Funktionen</b></p>
+<ul>
+<li>Sperrlisten aus dem Netz im Hosts-, Domain- oder einfachen Adblock-Format; standardmäßig AdAway und die Liste von Peter Lowe, HaGeZi Light zuschaltbar</li>
+<li>Listen aktualisieren sich etwa einmal am Tag, auf Wunsch nur im WLAN; schlägt ein Download fehl, bleibt die letzte funktionierende Liste aktiv</li>
+<li>Eigene Einträge in Gruppen: einen Namen sperren oder auf eine Adresse umleiten</li>
+<li>Whitelist und ganze Apps, die am Filter vorbeilaufen (für Streaming- oder Banking-Apps, die damit nicht klarkommen)</li>
+<li>Protokoll der gesperrten Namen mit Anzahl und der App, die gefragt hat; Freigabe mit einem Tippen (standardmäßig aus)</li>
+<li>Statistik für heute und insgesamt</li>
+<li>Pause für 5 Minuten oder eine Stunde, Schnelleinstellungs-Kachel, nach einem Neustart wieder an</li>
+<li>Benachrichtigung abschaltbar</li>
+<li>Export und Import der Konfiguration</li>
+<li>DNS-Anfragen verschlüsselt (DNS over TLS) mit Cloudflare, Quad9, Google und AdGuard</li>
+<li>Deutsch, Englisch, Spanisch, Französisch, Italienisch, Niederländisch, Polnisch und Portugiesisch, helles und dunkles Design</li>
+</ul>
+
+<p><b>Datenschutz</b><br>
+Kein Tracking, keine Analyse, kein Konto. Das Handy verlassen nur die DNS-Anfragen an den gewählten Server und die Downloads der Listen.</p>
+
+<p><b>Gut zu wissen</b><br>
+Es kann immer nur ein VPN aktiv sein. Das private DNS von Android muss aus oder auf automatisch stehen. Browser mit eigenem DNS über HTTPS umgehen den Filter.</p>
+
+<p>Die Windows-Version von HostsPal gibt es auf <a href="https://hostspal.net">hostspal.net</a>.</p>

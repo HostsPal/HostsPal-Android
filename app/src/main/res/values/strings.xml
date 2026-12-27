@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">HostsPal</string>
+
+    <!-- Navigation -->
+    <string name="tab_status">Status</string>
+    <string name="tab_log">Blocked</string>
+    <string name="tab_lists">Lists</string>
+    <string name="tab_entries">Entries</string>
+    <string name="tab_more">More</string>
+
+    <!-- Status -->
+    <string name="status_on">Protection on</string>
+    <string name="status_off">Protection off</string>
+    <string name="status_paused">Paused until %1$s</string>
+    <string name="status_protected">Ads and trackers are blocked</string>
+    <string name="status_unprotected">Ads and trackers are not blocked</string>
+    <string name="status_paused_text">All queries are let through</string>
+    <plurals name="lists_hosts">
+        <item quantity="one">%1$d list · %2$s hosts</item>
+        <item quantity="other">%1$d lists · %2$s hosts</item>
+    </plurals>
+    <string name="stats_explain">A query is one look-up of a host name (DNS) that an app or website on the phone makes. Blocked means: HostsPal stopped the connection to an ad, tracking or malware server before it started.</string>
+    <string name="stats_today">Today</string>
+    <string name="stats_total">Total</string>
+    <string name="stats_total_since">Total since %1$s</string>
+    <string name="stats_blocked_share">blocked · %1$d %%</string>
+    <string name="stats_of_queries">of %1$s queries</string>
+    <string name="stats_what">What is counted here?</string>
+    <string name="status_no_lists">No blocklist downloaded yet – this happens automatically after switching on.</string>
+    <string name="pause_5">Pause 5 min</string>
+    <string name="pause_60">Pause 1 h</string>
+    <string name="resume">Resume</string>
+    <string name="lists_updated">Lists updated %1$s</string>
+    <string name="lists_never">Lists not updated yet</string>
+    <string name="lists_wait_wifi">The next automatic update waits for Wi-Fi.</string>
+    <string name="update_now">Update now</string>
+    <string name="updating">Updating …</string>
+    <string name="private_dns_warning">Android\'s “Private DNS” is set to a provider. Queries then bypass HostsPal. Set it to “Off” or “Automatic”.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="always_on_hint">Tip: set HostsPal as “Always-on VPN” in the Android VPN settings – then Android keeps it running reliably.</string>
+    <string name="vpn_settings">VPN settings</string>
+    <string name="hint_done">Done</string>
+    <string name="vpn_denied">Without the VPN permission, HostsPal cannot filter.</string>
+
+    <!-- Log -->
+    <string name="log_empty">Nothing blocked yet. Hosts that HostsPal blocks show up here – with one tap you can allow one again.</string>
+    <string name="log_allow">Allow</string>
+    <string name="log_clear">Clear</string>
+    <string name="log_switch">Record blocked hosts</string>
+    <string name="log_off">The log is off. Switch it on when something does not work – you then see which hosts HostsPal blocks and can allow one with a single tap. The list stays on the phone and is cleared when you switch the log off.</string>
+    <string name="log_summary">%1$s different hosts · %2$s queries blocked since the log was switched on</string>
+    <string name="log_sort_count">Most frequent</string>
+    <string name="log_sort_recent">Most recent</string>
+    <string name="log_last">last %1$s</string>
+    <string name="log_allow_app">Allow app “%1$s” completely</string>
+    <string name="log_app_allowed">App “%1$s” is allowed</string>
+    <string name="log_app_allowed_msg">“%1$s” now runs without the filter</string>
+    <string name="log_allowed">%1$s is allowed now</string>
+
+    <!-- Lists -->
+    <string name="lists_intro">Compact lists keep HostsPal fast. AdAway and Peter Lowe together block about 10,000 ad and tracking servers.</string>
+    <string name="list_add">Add list</string>
+    <string name="list_own">Own address</string>
+    <string name="list_size">About %1$s names</string>
+    <string name="list_active">%1$s is active</string>
+    <string name="list_add_named">Add %1$s</string>
+    <string name="list_text_adaway">Ads in apps and on mobile sites. Small, rarely blocks too much.</string>
+    <string name="list_text_peterlowe">Ad and tracking servers. Small, complements AdAway.</string>
+    <string name="list_text_oisd">Ads and trackers, chosen so that hardly anything breaks.</string>
+    <string name="list_text_hagezi_light">Ads, trackers and telemetry. The next step if you still see many ads.</string>
+    <string name="list_text_hagezi_normal">Stricter than Light, which it already contains. An app may stop working now and then.</string>
+    <string name="done">Done</string>
+    <string name="list_name">Name</string>
+    <string name="list_url">URL</string>
+    <string name="list_url_https">Only addresses with https://</string>
+    <string name="list_status_ok">%1$s entries · %2$s</string>
+    <string name="list_status_new">Not downloaded yet</string>
+    <string name="list_status_error">Error: %1$s</string>
+    <string name="list_delete">Remove list</string>
+    <string name="list_delete_confirm">Remove “%1$s”?</string>
+
+    <!-- Entries -->
+    <string name="entries_own">Own</string>
+    <string name="entries_whitelist">Whitelist</string>
+    <string name="entries_apps">Apps</string>
+    <string name="apps_intro">Allowed apps bypass the filter completely – nothing is blocked, and there is no protection against malware sites either. Meant for streaming or banking apps that do not work with the filter. HostsPal reconnects briefly when this changes.</string>
+    <string name="apps_search">Search apps</string>
+    <string name="apps_hint_android_auto">Google service, allowed by default. Android Auto does not connect while it runs through a VPN.</string>
+    <string name="apps_hint_play_services">Google service, allowed by default – Android Auto needs it. Switched off, HostsPal also filters Google’s own trackers.</string>
+    <string name="apps_hint_google">Google service, allowed by default so that Android Auto works.</string>
+    <string name="apps_allowed_count">%1$d allowed</string>
+    <string name="apps_bypass">Allowed – no filter</string>
+    <string name="entries_empty">No own entries. Block a site for a while or give a device in your home network a name.</string>
+    <string name="entry_add">Add entry</string>
+    <string name="entry_edit">Edit entry</string>
+    <string name="entry_host">Host name</string>
+    <string name="entry_address">Address (empty = block)</string>
+    <string name="entry_group">Group (optional)</string>
+    <string name="entry_comment">Comment (optional)</string>
+    <string name="entry_blocked">blocked</string>
+    <string name="entry_invalid_host">Invalid host name</string>
+    <string name="entry_invalid_address">Invalid IP address</string>
+    <string name="no_group">No group</string>
+    <string name="whitelist_intro">Hosts here are never blocked by a list – including their subdomains.</string>
+    <string name="whitelist_empty">The whitelist is empty.</string>
+    <string name="whitelist_add">Allow host</string>
+
+    <!-- More -->
+    <string name="settings">Settings</string>
+    <string name="upstream_title">DNS server for allowed hosts</string>
+    <string name="upstream_cf_security">Cloudflare 1.1.1.2 – blocks malware (default)</string>
+    <string name="upstream_cf">Cloudflare 1.1.1.1</string>
+    <string name="upstream_quad9">Quad9 9.9.9.9 – blocks malware</string>
+    <string name="upstream_network">DNS of the network – the router on Wi-Fi, the mobile carrier on the go</string>
+    <string name="upstream_custom">Own server</string>
+    <string name="upstream_local_hint">Names from the home network (e.g. fritz.box, device names) are always asked at the router.</string>
+    <string name="upstream_custom_hint">IP addresses, separated by commas</string>
+    <string name="encrypt_dns">Encrypt DNS queries (DNS over TLS)</string>
+    <string name="encrypt_dns_on">The Wi-Fi or mobile provider cannot read or change which hosts are looked up. If a network blocks this, HostsPal asks unencrypted there.</string>
+    <string name="encrypt_dns_active">Active: encrypted to %1$s. If a network blocks this, HostsPal asks unencrypted there.</string>
+    <string name="encrypt_dns_blocked">This network does not allow encrypted queries. HostsPal asks unencrypted here and tries again every few minutes.</string>
+    <string name="encrypt_dns_off">Off: the Wi-Fi or mobile provider can read which hosts are looked up.</string>
+    <string name="encrypt_dns_network">Not available with the DNS of the network. Whether the router encrypts its own queries is set in the router.</string>
+    <string name="encrypt_dns_unknown">Not available for this server. It works with Cloudflare, Quad9, Google and AdGuard.</string>
+    <string name="start_on_boot">Switch protection on after a restart</string>
+    <string name="show_notification">Show a notification while protection is on</string>
+    <string name="show_notification_off">HostsPal runs quietly in the background. Android only shows its key icon for the VPN. Pause and switch off from the app or the quick settings tile.</string>
+    <string name="wifi_only">Update lists only on Wi-Fi</string>
+    <string name="language">Language of the app</string>
+    <string name="data">Data</string>
+    <string name="export">Export configuration</string>
+    <string name="import_">Import configuration</string>
+    <string name="exported">Configuration exported</string>
+    <string name="imported">Configuration imported</string>
+    <string name="import_failed">Import failed: %1$s</string>
+    <string name="updates">App updates</string>
+    <string name="update_fdroid">This version comes from F-Droid. The F-Droid app installs the updates.</string>
+    <string name="update_check">Check for updates</string>
+    <string name="update_checking">Checking …</string>
+    <string name="update_current">You have the latest version.</string>
+    <string name="update_available">Version %1$s is available.</string>
+    <string name="update_install">Install %1$s</string>
+    <string name="update_browser">Download in the browser instead</string>
+    <string name="update_downloading">Downloading %1$s …</string>
+    <string name="update_installing">Installing %1$s – HostsPal restarts briefly.</string>
+    <string name="update_permission">To install updates itself, HostsPal needs Android’s permission to install apps.</string>
+    <string name="update_allow">Allow updates</string>
+    <string name="update_failed">Update failed: %1$s</string>
+    <string name="update_auto">Install updates automatically</string>
+    <string name="update_info">Once a day HostsPal checks hostspal.net for a new version. It only installs its own updates, and only if they are signed with the same key as this app.</string>
+    <string name="channel_updates">App updates</string>
+    <string name="update_available_title">HostsPal %1$s is available</string>
+    <string name="update_ready_title">HostsPal update ready</string>
+    <string name="update_tap">Tap to install it.</string>
+    <string name="setup_title">Set up HostsPal</string>
+    <string name="setup_text">To protect you, HostsPal needs these permissions:</string>
+    <string name="setup_vpn">VPN connection – for DNS only, other traffic does not pass through it</string>
+    <string name="setup_notifications">Notifications – protection status, pause and updates</string>
+    <string name="setup_install">Install apps – for automatic updates of HostsPal (optional)</string>
+    <string name="setup_allow">Allow</string>
+    <string name="setup_done">Done</string>
+    <string name="setup_later">Later</string>
+    <string name="setup_close">Finish</string>
+    <string name="about">About HostsPal</string>
+    <string name="version">Version %1$s</string>
+    <string name="about_text">DNS filter for Android: blocklists, own entries and a protection switch. Free and open source, no tracking.</string>
+    <string name="website">Website</string>
+    <string name="warranty_title">No warranty</string>
+    <string name="warranty_text">HostsPal is provided free of charge and without any warranty, as stated in the MIT license. You use it at your own risk. Blocklists come from third parties; their authors are responsible for their content.</string>
+    <string name="licenses">Licenses</string>
+    <string name="limits_title">Limits of a DNS filter</string>
+    <string name="limits_text">Only one VPN can be active at a time. Apps with their own encrypted DNS (e.g. Chrome “Secure DNS”) bypass the filter. Ads that come from the same domain as the content – e.g. on YouTube – cannot be blocked by host name.</string>
+
+    <!-- Common -->
+    <string name="add">Add</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+
+    <!-- Notification and tile -->
+    <string name="channel_protection">Protection</string>
+    <string name="notif_on_title">Protection on</string>
+    <string name="notif_on_text">Ads and trackers are blocked</string>
+    <string name="notif_paused_title">Protection paused</string>
+    <string name="notif_paused_text">Back on at %1$s</string>
+    <string name="action_pause5">5 min pause</string>
+    <string name="action_pause60">1 h pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_off">Switch off</string>
+    <string name="tile_on">On</string>
+    <string name="tile_off">Off</string>
+    <string name="tile_paused">Paused</string>
+</resources>

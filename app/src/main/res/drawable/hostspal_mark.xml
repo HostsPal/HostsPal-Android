@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- assets/branding/hostspal-mark.svg as a vector drawable -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp" android:height="64dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:pathData="M14,0 H50 A14,14 0 0 1 64,14 V50 A14,14 0 0 1 50,64 H14 A14,14 0 0 1 0,50 V14 A14,14 0 0 1 14,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="0" android:startY="0" android:endX="64" android:endY="64"
+                android:startColor="#14B8A6" android:endColor="#2563EB" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FFFFFF" android:pathData="M32 10 L49 16.5 V30.5 C49 41.5 41.5 49.5 32 53.5 C22.5 49.5 15 41.5 15 30.5 V16.5 Z" />
+    <path android:strokeColor="#1D4ED8" android:strokeWidth="5" android:strokeLineCap="round"
+        android:strokeLineJoin="round" android:pathData="M24 31.5 L29.5 37 L40.5 26" />
+</vector>

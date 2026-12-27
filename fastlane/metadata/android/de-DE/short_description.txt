@@ -1,0 +1,1 @@
+Blockiert Werbung und Tracker per Hosts-Listen. Lokaler DNS-Filter, akkuschonend

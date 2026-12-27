@@ -1,0 +1,27 @@
+# Draft for https://gitlab.com/fdroid/fdroiddata, see fdroid/README.md
+Categories:
+  - Connectivity
+  - Security
+License: MIT
+WebSite: https://www.hostspal.net
+SourceCode: https://github.com/HostsPal/HostsPal-Android
+IssueTracker: https://github.com/HostsPal/HostsPal-Android/issues
+Changelog: https://github.com/HostsPal/HostsPal-Android/blob/HEAD/CHANGELOG.md
+
+AutoName: HostsPal
+
+RepoType: git
+Repo: https://github.com/HostsPal/HostsPal-Android.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 17
+    commit: v1.0.0
+    subdir: app
+    gradle:
+      - fdroid
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 17
