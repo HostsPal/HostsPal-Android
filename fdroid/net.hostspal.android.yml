@@ -1,6 +1,7 @@
 # Draft for https://gitlab.com/fdroid/fdroiddata, see fdroid/README.md
 Categories:
-  - Connectivity
+  - DNS & Hosts
+  - Firewall
   - Security
 License: MIT
 WebSite: https://www.hostspal.net
