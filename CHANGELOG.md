@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.1
 - The start date of the total count and long tab names are no longer cut off.
 
 ## 1.0.0
