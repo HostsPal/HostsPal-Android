@@ -2,8 +2,9 @@
 Categories:
   - DNS & Hosts
   - Firewall
-  - Security
 License: MIT
+AuthorName: HostsPal
+AuthorEmail: info@hostspal.net
 WebSite: https://www.hostspal.net
 SourceCode: https://github.com/HostsPal/HostsPal-Android
 IssueTracker: https://github.com/HostsPal/HostsPal-Android/issues

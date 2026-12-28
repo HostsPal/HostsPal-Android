@@ -84,6 +84,11 @@ val copyLegal by tasks.registering(Copy::class) {
 }
 tasks.named("preBuild") { dependsOn(copyLegal) }
 
+// The baseline profile differs between machines, F-Droid compares the APK byte by byte
+tasks.configureEach {
+    if (name.contains("Fdroid") && name.contains("ArtProfile")) enabled = false
+}
+
 dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2025.02.00")
     implementation(composeBom)

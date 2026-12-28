@@ -2,3 +2,7 @@
 gradlew text eol=lf
 *.bat text eol=crlf
 *.jar binary
+# Copied into the APK, must be the same on every system
+LICENSE text eol=lf
+*.md text eol=lf
+legal/*.txt text eol=lf
