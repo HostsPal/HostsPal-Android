@@ -22,7 +22,7 @@
     <string name="stats_explain">Una consulta es la búsqueda de un nombre de host (DNS) que hace una app o una web en el teléfono. Bloqueada significa que HostsPal impidió la conexión con un servidor de anuncios, de rastreo o malicioso antes de que empezara.</string>
     <string name="stats_today">Hoy</string>
     <string name="stats_total">Total</string>
-    <string name="stats_total_since">Total desde %1$s</string>
+    <string name="stats_since">desde %1$s</string>
     <string name="stats_blocked_share">bloqueadas · %1$d %%</string>
     <string name="stats_of_queries">de %1$s consultas</string>
     <string name="stats_what">¿Qué se cuenta aquí?</string>

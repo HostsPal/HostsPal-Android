@@ -21,7 +21,7 @@
     <string name="stats_explain">Eine Anfrage ist das Nachschlagen eines Hostnamens (DNS), das eine App oder Website auf dem Handy auslöst. Blockiert heißt: HostsPal hat die Verbindung zu einem Werbe-, Tracking- oder Schadserver gar nicht erst zustande kommen lassen.</string>
     <string name="stats_today">Heute</string>
     <string name="stats_total">Gesamt</string>
-    <string name="stats_total_since">Gesamt seit %1$s</string>
+    <string name="stats_since">seit %1$s</string>
     <string name="stats_blocked_share">blockiert · %1$d %%</string>
     <string name="stats_of_queries">von %1$s Anfragen</string>
     <string name="stats_what">Was wird hier gezählt?</string>

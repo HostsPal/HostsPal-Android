@@ -22,7 +22,7 @@
     <string name="stats_explain">Una richiesta è la ricerca di un nome host (DNS) fatta da un’app o da un sito sul telefono. Bloccata significa che HostsPal ha fermato la connessione a un server pubblicitario, di tracciamento o dannoso prima che iniziasse.</string>
     <string name="stats_today">Oggi</string>
     <string name="stats_total">Totale</string>
-    <string name="stats_total_since">Totale dal %1$s</string>
+    <string name="stats_since">dal %1$s</string>
     <string name="stats_blocked_share">bloccate · %1$d %%</string>
     <string name="stats_of_queries">su %1$s richieste</string>
     <string name="stats_what">Che cosa viene contato qui?</string>

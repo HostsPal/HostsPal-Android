@@ -23,7 +23,7 @@
     <string name="stats_explain">A query is one look-up of a host name (DNS) that an app or website on the phone makes. Blocked means: HostsPal stopped the connection to an ad, tracking or malware server before it started.</string>
     <string name="stats_today">Today</string>
     <string name="stats_total">Total</string>
-    <string name="stats_total_since">Total since %1$s</string>
+    <string name="stats_since">since %1$s</string>
     <string name="stats_blocked_share">blocked · %1$d %%</string>
     <string name="stats_of_queries">of %1$s queries</string>
     <string name="stats_what">What is counted here?</string>

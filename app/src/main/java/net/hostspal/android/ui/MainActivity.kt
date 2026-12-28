@@ -25,12 +25,15 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.MutableIntState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -236,7 +239,7 @@ private fun AppScaffold(openTab: MutableIntState, onSwitchOn: () -> Unit, onExpo
                                 contentDescription = null,
                             )
                         },
-                        label = { Text(stringResource(t.label), maxLines = 1) },
+                        label = { TabLabel(stringResource(t.label)) },
                     )
                 }
             }
@@ -252,4 +255,16 @@ private fun AppScaffold(openTab: MutableIntState, onSwitchOn: () -> Unit, onExpo
             }
         }
     }
+}
+
+/** One line that shrinks until it fits, for long words and large system fonts. */
+@Composable
+private fun TabLabel(text: String) {
+    val style = LocalTextStyle.current
+    var scale by remember(text, style, LocalDensity.current) { mutableFloatStateOf(1f) }
+    Text(
+        text, maxLines = 1, softWrap = false,
+        style = style.copy(fontSize = style.fontSize * scale, letterSpacing = style.letterSpacing * scale),
+        onTextLayout = { if (it.didOverflowWidth && scale > 0.4f) scale *= 0.94f },
+    )
 }

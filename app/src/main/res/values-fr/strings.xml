@@ -22,7 +22,7 @@
     <string name="stats_explain">Une requête est la recherche d’un nom d’hôte (DNS) par une appli ou un site sur le téléphone. Bloquée signifie que HostsPal a empêché la connexion à un serveur publicitaire, de pistage ou malveillant avant même qu’elle commence.</string>
     <string name="stats_today">Aujourd’hui</string>
     <string name="stats_total">Total</string>
-    <string name="stats_total_since">Total depuis le %1$s</string>
+    <string name="stats_since">depuis le %1$s</string>
     <string name="stats_blocked_share">bloquées · %1$d %%</string>
     <string name="stats_of_queries">sur %1$s requêtes</string>
     <string name="stats_what">Qu’est-ce qui est compté ici ?</string>

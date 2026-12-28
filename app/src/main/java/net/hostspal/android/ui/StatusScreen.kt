@@ -12,8 +12,10 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -69,6 +71,7 @@ fun StatusScreen(onSwitchOn: () -> Unit) {
     val updating by ListUpdater.running.collectAsState()
     var today by remember { mutableStateOf(DnsStats.Counts.ZERO) }
     var total by remember { mutableStateOf(DnsStats.Counts.ZERO) }
+    var day by remember { mutableStateOf("") }
     var since by remember { mutableStateOf("") }
     var strictPrivateDns by remember { mutableStateOf(false) }
     var waitsForWifi by remember { mutableStateOf(false) }
@@ -80,7 +83,8 @@ fun StatusScreen(onSwitchOn: () -> Unit) {
     }
     LaunchedEffect(Unit) {
         while (true) {
-            today = Protection.stats.day(LocalDate.now().toString())
+            day = LocalDate.now().toString()
+            today = Protection.stats.day(day)
             total = Protection.stats.total()
             since = Protection.stats.since
             strictPrivateDns = isStrictPrivateDns(context)
@@ -167,17 +171,12 @@ fun StatusScreen(onSwitchOn: () -> Unit) {
         }
 
         // --- statistics ---
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            StatTile(stringResource(R.string.stats_today), today, nf, Modifier.weight(1f))
-            val sinceText = remember(since) {
-                runCatching {
-                    val d = LocalDate.parse(since)
-                    DateFormat.getDateFormat(context).format(java.util.Date(d.atStartOfDay(java.time.ZoneId.systemDefault()).toInstant().toEpochMilli()))
-                }.getOrNull()
-            }
+        Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            val tile = Modifier.weight(1f).fillMaxHeight()
+            StatTile(stringResource(R.string.stats_today), shortDate(context, day), today, nf, tile)
             StatTile(
-                if (sinceText != null) stringResource(R.string.stats_total_since, sinceText) else stringResource(R.string.stats_total),
-                total, nf, Modifier.weight(1f),
+                stringResource(R.string.stats_total),
+                shortDate(context, since)?.let { stringResource(R.string.stats_since, it) }, total, nf, tile,
             )
         }
         var explain by rememberSaveable { mutableStateOf(false) }
@@ -293,15 +292,22 @@ private fun openSettings(context: Context, action: String) {
     }
 }
 
+/** ISO day in the date format of the phone, null if there is none yet. */
+private fun shortDate(context: Context, day: String): String? = runCatching {
+    val start = LocalDate.parse(day).atStartOfDay(java.time.ZoneId.systemDefault()).toInstant()
+    DateFormat.getDateFormat(context).format(java.util.Date.from(start))
+}.getOrNull()
+
 @Composable
-private fun StatTile(label: String, c: DnsStats.Counts, nf: NumberFormat, modifier: Modifier) {
+private fun StatTile(label: String, date: String?, c: DnsStats.Counts, nf: NumberFormat, modifier: Modifier) {
     Card(
         modifier,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
         shape = RoundedCornerShape(20.dp),
     ) {
         Column(Modifier.padding(horizontal = 16.dp, vertical = 14.dp)) {
-            Text(label, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1)
+            Text(label, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(date.orEmpty(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Text(
                 nf.format(c.blocked), style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.SemiBold,
                 maxLines = 1, modifier = Modifier.padding(top = 4.dp),
@@ -309,7 +315,7 @@ private fun StatTile(label: String, c: DnsStats.Counts, nf: NumberFormat, modifi
             Text(stringResource(R.string.stats_blocked_share, c.percent), style = MaterialTheme.typography.bodyMedium)
             Text(
                 stringResource(R.string.stats_of_queries, nf.format(c.queries)), style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
     }
