@@ -30,7 +30,7 @@ internal object SelfInstaller {
 
     /** HostsPal may install apps. */
     fun allowed(context: Context): Boolean =
-        BuildConfig.UPDATE_CHECK && runCatching { context.packageManager.canRequestPackageInstalls() }.getOrDefault(false)
+        runCatching { context.packageManager.canRequestPackageInstalls() }.getOrDefault(false)
 
     /** Android's "Install unknown apps" page for HostsPal. */
     fun openPermission(context: Context) {

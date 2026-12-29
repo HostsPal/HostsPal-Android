@@ -22,7 +22,7 @@ if (-not $env:JAVA_HOME) {
     $jdk = Get-ChildItem "$env:USERPROFILE\.jdks" -Directory -Filter 'jdk-17*' -ErrorAction SilentlyContinue | Select-Object -First 1
     if ($jdk) { $env:JAVA_HOME = $jdk.FullName }
 }
-& (Join-Path $root 'gradlew.bat') -p $root testWebDebugUnitTest assembleWebRelease --console=plain -q
+& (Join-Path $root 'gradlew.bat') -p $root testDebugUnitTest assembleRelease --console=plain -q
 if ($LASTEXITCODE -ne 0) { throw "Gradle failed (exit code $LASTEXITCODE)" }
 
 if (-not $Notes) {
@@ -38,7 +38,7 @@ New-Item -ItemType Directory -Force $out | Out-Null
 Get-ChildItem $out -Filter 'HostsPal-*.apk' | Remove-Item -Force
 $apkName = "HostsPal-$name.apk"
 $apk = Join-Path $out $apkName
-Copy-Item (Join-Path $root 'app\build\outputs\apk\web\release\app-web-release.apk') $apk -Force
+Copy-Item (Join-Path $root 'app\build\outputs\apk\release\app-release.apk') $apk -Force
 $sha = (Get-FileHash $apk -Algorithm SHA256).Hash.ToLowerInvariant()
 
 $manifest = [ordered]@{

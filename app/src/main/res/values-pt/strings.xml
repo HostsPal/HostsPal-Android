@@ -134,7 +134,6 @@
     <string name="imported">Configuração importada</string>
     <string name="import_failed">Falha na importação: %1$s</string>
     <string name="updates">Atualizações do app</string>
-    <string name="update_fdroid">Esta versão vem do F-Droid. O app F-Droid instala as atualizações.</string>
     <string name="update_check">Procurar atualizações</string>
     <string name="update_checking">Procurando…</string>
     <string name="update_current">Você tem a versão mais recente.</string>

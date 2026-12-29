@@ -1,1 +1,0 @@
-- Startdatum der Gesamtzahl und lange Namen in der unteren Leiste werden nicht mehr abgeschnitten

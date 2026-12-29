@@ -138,7 +138,7 @@ fun MoreScreen(onExport: () -> Unit, onImport: () -> Unit) {
             SwitchRow(stringResource(R.string.wifi_only), settings.updateOnWifiOnly) { on ->
                 setSettings { it.copy(updateOnWifiOnly = on) }
                 ListUpdater.schedule(context, replace = true)
-                if (BuildConfig.UPDATE_CHECK) AppUpdater.schedule(context, replace = true)
+                AppUpdater.schedule(context, replace = true)
             }
         }
 
@@ -153,14 +153,7 @@ fun MoreScreen(onExport: () -> Unit, onImport: () -> Unit) {
 
         // --- app updates ---
         Text(stringResource(R.string.updates), style = MaterialTheme.typography.titleLarge)
-        if (BuildConfig.UPDATE_CHECK) UpdatesSection(settings.autoUpdate) { on -> setSettings { it.copy(autoUpdate = on) } }
-        else Section {
-            Text(stringResource(R.string.version, BuildConfig.VERSION_NAME), style = MaterialTheme.typography.bodyLarge)
-            Text(
-                stringResource(R.string.update_fdroid), style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp),
-            )
-        }
+        UpdatesSection(settings.autoUpdate) { on -> setSettings { it.copy(autoUpdate = on) } }
 
         // --- data ---
         Text(stringResource(R.string.data), style = MaterialTheme.typography.titleLarge)

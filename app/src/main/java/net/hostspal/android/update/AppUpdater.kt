@@ -85,11 +85,6 @@ object AppUpdater {
         )
     }
 
-    /** F-Droid build: F-Droid brings the updates. */
-    fun cancel(context: Context) {
-        WorkManager.getInstance(context).cancelUniqueWork(WORK)
-    }
-
     fun canInstall(context: Context) = SelfInstaller.allowed(context)
     fun openPermission(context: Context) = SelfInstaller.openPermission(context)
 
@@ -185,7 +180,6 @@ object AppUpdater {
 
     /** Checks for a new version if Android put off the daily run. */
     internal suspend fun catchUp(context: Context) {
-        if (!BuildConfig.UPDATE_CHECK) return
         val prefs = context.getSharedPreferences("app", Context.MODE_PRIVATE)
         if (!ListUpdater.isOverdue(prefs.getLong(PREF_CHECKED, 0))) return
         if (!ListUpdater.networkAllowed(context) || !ListUpdater.batteryOk(context)) return

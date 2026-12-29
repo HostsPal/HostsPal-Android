@@ -133,7 +133,6 @@
     <string name="imported">Configuratie geïmporteerd</string>
     <string name="import_failed">Importeren mislukt: %1$s</string>
     <string name="updates">App-updates</string>
-    <string name="update_fdroid">Deze versie komt van F-Droid. De F-Droid-app installeert de updates.</string>
     <string name="update_check">Naar updates zoeken</string>
     <string name="update_checking">Zoeken…</string>
     <string name="update_current">Je hebt de nieuwste versie.</string>

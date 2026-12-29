@@ -14,6 +14,6 @@ class HostsPalApp : Application() {
         FilterVpnService.createChannel(this)
         AppUpdater.createChannel(this)
         ListUpdater.schedule(this)
-        if (BuildConfig.UPDATE_CHECK) AppUpdater.schedule(this) else AppUpdater.cancel(this)
+        AppUpdater.schedule(this)
     }
 }

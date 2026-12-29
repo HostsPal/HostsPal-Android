@@ -44,7 +44,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.launch
-import net.hostspal.android.BuildConfig
 import net.hostspal.android.R
 import net.hostspal.android.data.ConfigStore
 import net.hostspal.android.update.AppUpdater
@@ -91,7 +90,7 @@ class MainActivity : ComponentActivity() {
             ListUpdater.runNow(this)
             // "Only on Wi-Fi" may differ in the imported settings
             ListUpdater.schedule(this, replace = true)
-            if (BuildConfig.UPDATE_CHECK) AppUpdater.schedule(this, replace = true)
+            AppUpdater.schedule(this, replace = true)
         }.onFailure { toast(getString(R.string.import_failed, it.message ?: "")) }
     }
 
@@ -146,7 +145,7 @@ class MainActivity : ComponentActivity() {
     private fun openUpdates() {
         openTab.intValue = Tab.More.ordinal
         val status = AppUpdater.status.value
-        if (BuildConfig.UPDATE_CHECK && (status is AppUpdater.Status.Idle || status is AppUpdater.Status.UpToDate))
+        if (status is AppUpdater.Status.Idle || status is AppUpdater.Status.UpToDate)
             lifecycleScope.launch { AppUpdater.check(this@MainActivity) }
     }
 
@@ -175,7 +174,7 @@ class MainActivity : ComponentActivity() {
         setup.value = SetupState(
             vpn = Protection.isPrepared(this),
             notifications = notificationsAllowed(),
-            install = if (BuildConfig.UPDATE_CHECK && ConfigStore.config.value.settings.autoUpdate) AppUpdater.canInstall(this) else null,
+            install = if (ConfigStore.config.value.settings.autoUpdate) AppUpdater.canInstall(this) else null,
         )
     }
 

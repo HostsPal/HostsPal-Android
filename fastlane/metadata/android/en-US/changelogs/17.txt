@@ -1,3 +1,0 @@
-- First public release: blocks ads, trackers and malware sites in apps and browsers, without root
-- Compact blocklists, own entries, whitelist, allowed apps
-- Encrypted DNS, log of blocked hosts, eight languages

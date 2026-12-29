@@ -1,3 +1,0 @@
-- Erste öffentliche Version: sperrt Werbung, Tracker und Schadseiten in Apps und Browsern, ohne Root
-- Kompakte Sperrlisten, eigene Einträge, Whitelist, zugelassene Apps
-- Verschlüsseltes DNS, Protokoll der blockierten Hosts, acht Sprachen

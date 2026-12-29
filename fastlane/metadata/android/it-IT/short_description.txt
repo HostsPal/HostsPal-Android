@@ -1,1 +1,0 @@
-Blocca pubblicità e tracker con liste hosts. Filtro DNS locale e leggero

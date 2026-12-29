@@ -1,1 +1,0 @@
-Blokkeert advertenties en trackers met hostslijsten. Lokaal DNS-filter, zuinig

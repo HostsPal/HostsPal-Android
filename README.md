@@ -46,10 +46,9 @@ signing key, and only if you allow it.
 Needs JDK 17 and the Android SDK (platform 35).
 
 ```
-gradlew testWebDebugUnitTest assembleWebRelease
+gradlew testDebugUnitTest assembleRelease
 ```
 
-- Flavor `web` updates itself, flavor `fdroid` has no updater.
 - Release builds are signed if `keystore.properties` names a keystore (`storeFile`, `storePassword`, `keyAlias`,
   `keyPassword`), otherwise they are unsigned.
 - `publish.ps1` builds the signed APK and the `latest.json` for the updater.

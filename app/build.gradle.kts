@@ -24,19 +24,6 @@ android {
         versionName = "1.0.1"
     }
 
-    // web: from hostspal.net, updates itself. fdroid: updated by F-Droid.
-    flavorDimensions += "distribution"
-    productFlavors {
-        create("web") {
-            dimension = "distribution"
-            buildConfigField("boolean", "UPDATE_CHECK", "true")
-        }
-        create("fdroid") {
-            dimension = "distribution"
-            buildConfigField("boolean", "UPDATE_CHECK", "false")
-        }
-    }
-
     signingConfigs {
         if (keystoreProps.getProperty("storeFile") != null) {
             create("release") {
@@ -71,7 +58,7 @@ android {
     // License texts for More → Licenses
     sourceSets["main"].assets.srcDir(layout.buildDirectory.dir("generated/legal"))
 
-    // F-Droid refuses Google's dependency-info block
+    // No dependency block for Google in the APK
     dependenciesInfo {
         includeInApk = false
         includeInBundle = false
@@ -83,11 +70,6 @@ val copyLegal by tasks.registering(Copy::class) {
     into(layout.buildDirectory.dir("generated/legal/legal"))
 }
 tasks.named("preBuild") { dependsOn(copyLegal) }
-
-// The baseline profile differs between machines, F-Droid compares the APK byte by byte
-tasks.configureEach {
-    if (name.contains("Fdroid") && name.contains("ArtProfile")) enabled = false
-}
 
 dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2025.02.00")
