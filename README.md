@@ -37,6 +37,7 @@ Own entries come before the whitelist, the whitelist before the blocklists.
 
 HostsPal needs Android 8 or later and is not in the Play Store. Download the APK from the website or from the
 [releases](https://github.com/HostsPal/HostsPal-Android/releases), open it and allow the installation. Then switch HostsPal on and confirm the VPN request.
+In [Obtainium](https://github.com/ImranR98/Obtainium), add `https://github.com/HostsPal/HostsPal-Android`.
 
 Once a day HostsPal looks for a new version. It only installs its own updates, with a matching checksum and the same
 signing key, and only if you allow it.
