@@ -1,0 +1,33 @@
+# Creates the GitHub release for a version tag: its section of the changelog and the APK from the website.
+# Upload the APK to the website first. Only an APK with the HostsPal signing key is accepted.
+name: Release
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag
+        required: true
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag || github.ref_name }}
+          CERT: e6bdc99eba5c6cb061f19d2e8bcffcb7bed86cc87241c3de8e5a62578dbd65f9
+        run: |
+          version="${TAG#v}"
+          apk="HostsPal-$version.apk"
+          awk -v v="$version" '/^## /{p=($2==v);next} p' CHANGELOG.md > notes.md
+          test -s notes.md
+          curl -fsS --retry 3 -o "$apk" "https://www.hostspal.net/download/android/$apk"
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$tools/apksigner" verify --print-certs "$apk" | tee certs.txt
+          grep -q "Signer #1 certificate SHA-256 digest: $CERT" certs.txt
+          "$tools/aapt2" dump badging "$apk" | grep -q "name='net.hostspal.android' .*versionName='$version'"
+          gh release create "$TAG" "$apk" --verify-tag --title "HostsPal for Android $version" --notes-file notes.md
