@@ -28,6 +28,6 @@ jobs:
           curl -fsS --retry 3 -o "$apk" "https://www.hostspal.net/download/android/$apk"
           tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
           "$tools/apksigner" verify --print-certs "$apk" | tee certs.txt
-          grep -q "Signer #1 certificate SHA-256 digest: $CERT" certs.txt
+          test "$(grep -oP "certificate SHA-256 digest: \K\w+" certs.txt | sort -u)" = "$CERT"
           "$tools/aapt2" dump badging "$apk" | grep -q "name='net.hostspal.android' .*versionName='$version'"
           gh release create "$TAG" "$apk" --verify-tag --title "HostsPal for Android $version" --notes-file notes.md
